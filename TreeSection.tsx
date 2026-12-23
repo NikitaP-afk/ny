@@ -1,4 +1,4 @@
-import { BALL_COLORS, BALL_COUNT, BALL_POSITIONS, COMPLIMENT_COUNT, EMPTY_COUNT } from "../data";
+import { BALL_COLORS, BALL_COUNT, BALL_POSITIONS, COMPLIMENT_COUNT, EMPTY_COUNT } from "./data";
 
 interface Props {
   found: number[];

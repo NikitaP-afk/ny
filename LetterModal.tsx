@@ -5,7 +5,7 @@ import {
   LETTER_PARAGRAPHS,
   LETTER_PS,
   SIGNATURE,
-} from "../data";
+} from "./data";
 import Confetti from "./Confetti";
 
 /** Главное письмо с пожеланиями — открывается зажжённой звездой */

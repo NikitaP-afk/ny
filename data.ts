@@ -3,11 +3,11 @@
    Замени значения на свои — и сайт станет полностью «её/его».
    ============================================================ */
 
-import photo1 from "./assets/photo-1.jpg";
-import photo2 from "./assets/photo-2.jpg";
-import photo3 from "./assets/photo-3.jpg";
-import photo4 from "./assets/photo-4.jpg";
-import photo5 from "./assets/photo-5.jpg";
+import photo1 from "./photo-1.jpg";
+import photo2 from "./photo-2.jpg";
+import photo3 from "./photo-3.jpg";
+import photo4 from "./photo-4.jpg";
+import photo5 from "./photo-5.jpg";
 
 /** Имя получателя — звучит на обложке, в ёлке и в письме */
 export const NAME = "Даша";

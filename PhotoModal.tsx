@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { PHOTOS } from "../data";
+import { PHOTOS } from "./data";
 
 interface Props {
   index: number;

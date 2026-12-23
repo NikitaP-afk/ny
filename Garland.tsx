@@ -1,4 +1,4 @@
-import { BULB_COLORS, PHOTOS } from "../data";
+import { BULB_COLORS, PHOTOS } from "./data";
 
 /* Провод — квадратичная кривая Безье в viewBox 1200×420 */
 const BULB_T = [0.11, 0.31, 0.5, 0.69, 0.89];

@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import Cover from "./components/Cover";
-import Garland from "./components/Garland";
-import PhotoModal from "./components/PhotoModal";
-import TreeSection from "./components/TreeSection";
-import ComplimentModal from "./components/ComplimentModal";
-import LetterModal from "./components/LetterModal";
-import Snowfall from "./components/Snowfall";
-import Starfield from "./components/Starfield";
+import Cover from "./Cover";
+import Garland from "./Garland";
+import PhotoModal from "./PhotoModal";
+import TreeSection from "./TreeSection";
+import ComplimentModal from "./ComplimentModal";
+import LetterModal from "./LetterModal";
+import Snowfall from "./Snowfall";
+import Starfield from "./Starfield";
 import {
   BALL_COUNT,
   COMPLIMENTS,

@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { NAME } from "../data";
+import { NAME } from "./data";
 
 interface Props {
   text: string;

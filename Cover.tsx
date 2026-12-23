@@ -1,4 +1,4 @@
-import { NAME } from "../data";
+import { NAME } from "./data";
 
 /** Обложка: зимняя ночь, имя получателя и кнопка начала */
 export default function Cover({ onStart }: { onStart: () => void }) {
